@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جمالك بـ 100 جنيه بس! | عيادة ومركز وقاية</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #fffaf7;
+        }
+        .bg-plum {
+            background-color: #800080;
+        }
+        .text-plum {
+            color: #800080;
+        }
+        .border-plum {
+            border-color: #800080;
+        }
+        
+        /* تأثير الأيقونات المضلعة الفريدة للقوات الرقمية */
+        .polygon-icon {
+            clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .polygon-icon:hover {
+            transform: scale(1.15) rotate(12deg);
+            filter: brightness(1.25);
+            box-shadow: 0 10px 20px rgba(239, 68, 68, 0.4);
+        }
+        
+        /* أنيميشن النبض لزر واتساب الإعلاني */
+        .pulse-btn {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        /* حركات التمرير التفاعلية لبطاقات الخدمات */
+        .interactive-card {
+            transition: all 0.3s ease-in-out;
+        }
+        .interactive-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-purple-200">
+
+    <header class="relative bg-plum text-white overflow-hidden py-12 px-4 shadow-xl">
+        <div class="absolute inset-0 bg-cover bg-center opacity-10" style="background-image: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80');"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="bg-amber-400 text-purple-950 font-extrabold px-4 py-1.5 rounded-full text-sm md:text-base tracking-wider uppercase shadow-md mb-4 inline-block">
+                ✨ أقوى عروض التجميل في عيادة ومركز وقاية ✨
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mt-2 mb-4 drop-shadow-md">
+                جمالك بـ <span class="text-amber-300 underline decoration-amber-400">100 جنيه</span> بس!
+            </h1>
+            <p class="text-lg md:text-xl text-purple-100 max-w-2xl mx-auto font-medium mb-6">
+                استمتعي بجلسات عناية احترافية متكاملة للبشرة، الشعر، والصحة والاسترخاء تحت إشراف طبي متخصص وبأحدث الأجهزة العالمية.
+            </p>
+            <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md text-white border border-white/20 px-4 py-2 rounded-lg text-sm md:text-base font-semibold">
+                <i class="fa-solid fa-user-doctor text-amber-300"></i>
+                <span>عيادة ومركز وقاية - تحت إشراف طبي متميز للدكتورة: نيفين حجاج</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+
+        <!-- Core Offers Cards (Based on photo_2026-07-05 04.05.27.jpeg) -->
+        <section class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-center mb-10 text-purple-950">
+                <i class="fa-solid fa-sparkles text-amber-500 mr-2"></i> قائمة الجلسات والخدمات المتاحة
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Skin Care Card -->
+                <div class="bg-white rounded-2xl shadow-lg border-t-8 border-teal-500 p-6 interactive-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-teal-50 rounded-full flex items-center justify-center text-teal-600 text-2xl mb-4 shadow-inner">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-950 mb-3">جلسات العناية بالبشرة</h3>
+                        <p class="text-sm text-gray-600 mb-4">بشرة نضرة وخالية من العيوب بأحدث التقنيات الطبية المعتمدة:</p>
+                        <ul class="space-y-2.5 text-sm font-semibold text-gray-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-teal-500"></i> تنظيف البشرة العميق (الهيدرافيشيال)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-teal-500"></i> ديرما بن مع ميزو النضارة والتفتيح</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-teal-500"></i> جلسات علاج حب الشباب والرؤوس السوداء</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-teal-500"></i> ديب إنفيوجن (Deep Infusion) لتجديد الخلايا</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-teal-500"></i> التقشير البارد وأحماض الفواكه</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex justify-between items-center">
+                        <span class="text-xs text-gray-400">سعر الجلسة</span>
+                        <span class="text-xl font-black text-teal-600">100 جـ.م فقط</span>
+                    </div>
+                </div>
+
+                <!-- Hair Care Card -->
+                <div class="bg-white rounded-2xl shadow-lg border-t-8 border-orange-500 p-6 interactive-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-orange-50 rounded-full flex items-center justify-center text-orange-600 text-2xl mb-4 shadow-inner">
+                            <i class="fa-solid fa-scissors"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-950 mb-3">حلول متكاملة للشعر</h3>
+                        <p class="text-sm text-gray-600 mb-4">وداعاً لمشاكل فروة الرأس والتلف بأحدث مستحضرات د. نيفين حجاج:</p>
+                        <ul class="space-y-2.5 text-sm font-semibold text-gray-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-orange-500"></i> ديتوكس فروة الرأس للتخلص من القشرة والدهون</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-orange-500"></i> علاج تساقط وتقصف وهيشات الشعر</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-orange-500"></i> جلسات ترميم وحمام كريم بأجهزة حديثة</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-orange-500"></i> تحفيز الفروة بجهاز الـ RF المطور</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex justify-between items-center">
+                        <span class="text-xs text-gray-400">سعر الجلسة</span>
+                        <span class="text-xl font-black text-orange-600">100 جـ.م فقط</span>
+                    </div>
+                </div>
+
+                <!-- Relaxation Card -->
+                <div class="bg-white rounded-2xl shadow-lg border-t-8 border-purple-600 p-6 interactive-card flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-purple-50 rounded-full flex items-center justify-center text-purple-600 text-2xl mb-4 shadow-inner">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-950 mb-3">جلسات إضافية واسترخاء</h3>
+                        <p class="text-sm text-gray-600 mb-4">لراحتك وصحتك العامة وتحسين جودة الدورة الدموية للجسم:</p>
+                        <ul class="space-y-2.5 text-sm font-semibold text-gray-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-purple-600"></i> الحجامة التجميلية لشد البشرة الطبيعي</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-purple-600"></i> مساج للوجه لتنشيط النضارة</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-purple-600"></i> تنظيف كامل للجسم بالبخار لإزالة السموم</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-purple-600"></i> علاج جلد الوزة الفعال بالجسم وتنعيمه</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex justify-between items-center">
+                        <span class="text-xs text-gray-400">سعر الجلسة</span>
+                        <span class="text-xl font-black text-purple-600">100 جـ.م فقط</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bg-amber-50 rounded-3xl p-8 md:p-12 mb-16 border border-amber-200 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100 rounded-full -mr-16 -mt-16 opacity-50"></div>
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <span class="text-amber-800 font-bold text-sm bg-amber-200 px-3 py-1 rounded-full mb-3 inline-block">جودة عالية وأمان تام</span>
+                    <h3 class="text-2xl md:text-3xl font-bold text-purple-950 mb-4">جلسات احترافية بأدق التكنيكات</h3>
+                    <p class="text-gray-700 leading-relaxed mb-6 text-sm md:text-base">
+                        نحرص دائماً على تطبيق أعلى معايير الجودة والسلامة. نستخدم في عيادة ومركز وقاية أرقى المواد وسيرومات الميزوثيرابي المعتمدة وجلسات الديرمابن بتعديلات دقيقة وعميقة ومخصصة حسب طبيعة بشرتك لضمان الحصول على أفضل النتائج بأمان كامل وتحت إشراف مباشر.
+                    </p>
+                    <div class="flex flex-wrap gap-4 text-xs font-bold text-amber-900">
+                        <span class="bg-white border border-amber-300 px-3 py-1.5 rounded-lg shadow-sm"><i class="fa-solid fa-microscope text-amber-600 ml-1"></i> أجهزة حديثة (RF & UltraSound)</span>
+                        <span class="bg-white border border-amber-300 px-3 py-1.5 rounded-lg shadow-sm"><i class="fa-solid fa-shield-halved text-amber-600 ml-1"></i> مواد آمنة 100%</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md border border-amber-100">
+                    <h4 class="font-bold text-purple-900 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-lightbulb text-amber-500"></i> معلومات تهمك قبل الحضور:
+                    </h4>
+                    <div class="space-y-3 text-xs md:text-sm text-gray-600">
+                        <div class="flex gap-2">
+                            <span class="font-bold text-amber-600">1.</span>
+                            <p>يتم اختيار وتعديل عمق سنون الديرمابن حسب حالة كل بشرة (نضارة، ندبات، مسام واسعة، أو تفتيح).</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="font-bold text-amber-600">2.</span>
+                            <p>نوفر لكل عميلة تعليمات دقيقة للعناية بالبشرة (Aftercare) لضمان ديمومة النتائج دون أي التهابات.</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="font-bold text-amber-600">3.</span>
+                            <p>جلسات تنظيف البشرة تشمل الهيدرافيشيال وماسكات الترطيب والتفتيح الفوري الفعالة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-3xl shadow-xl border border-purple-100 p-8 md:p-12 mb-16">
+            <div class="text-center max-w-xl mx-auto mb-10">
+                <h3 class="text-2xl md:text-3xl font-extrabold text-purple-950 mb-3">حساب باقة جمالك الشخصية 💖</h3>
+                <p class="text-gray-500 text-sm">حددي الجلسات التي تودين الاستمتاع بها واحسبي التكلفة فوراً لتأكيد حجزك!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Checkboxes of services -->
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4 pb-2 border-b">اختر الجلسات:</h4>
+                    <div class="space-y-3" id="services-checklist">
+                        <!-- Skin care check items -->
+                        <label class="flex items-center gap-3 p-3 bg-gray-50 hover:bg-purple-50 rounded-xl cursor-pointer transition">
+                            <input type="checkbox" value="100" class="w-5 h-5 accent-purple-700 service-item">
+                            <div>
+                                <span class="font-semibold text-gray-800 text-sm block">جلسة تنظيف هيدرافيشيال وتفتيح</span>
+                                <span class="text-xs text-gray-400">السعر: 100 جـ.م</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-gray-50 hover:bg-purple-50 rounded-xl cursor-pointer transition">
+                            <input type="checkbox" value="100" class="w-5 h-5 accent-purple-700 service-item">
+                            <div>
+                                <span class="font-semibold text-gray-800 text-sm block">ديرما بن وميزو النضارة والتفتيح</span>
+                                <span class="text-xs text-gray-400">السعر: 100 جـ.م</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-gray-50 hover:bg-purple-50 rounded-xl cursor-pointer transition">
+                            <input type="checkbox" value="100" class="w-5 h-5 accent-purple-700 service-item">
+                            <div>
+                                <span class="font-semibold text-gray-800 text-sm block">جلسة ديب إنفيوجن (Deep Infusion) مهدئة ومغذية</span>
+                                <span class="text-xs text-gray-400">السعر: 100 جـ.م</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-gray-50 hover:bg-purple-50 rounded-xl cursor-pointer transition">
+                            <input type="checkbox" value="100" class="w-5 h-5 accent-purple-700 service-item">
+                            <div>
+                                <span class="font-semibold text-gray-800 text-sm block">ديتوكس الفروة وجلسة ترميم الشعر</span>
+                                <span class="text-xs text-gray-400">السعر: 100 جـ.م</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-gray-50 hover:bg-purple-50 rounded-xl cursor-pointer transition">
+                            <input type="checkbox" value="100" class="w-5 h-5 accent-purple-700 service-item">
+                            <div>
+                                <span class="font-semibold text-gray-800 text-sm block">حجامة تجميلية ومساج للوجه</span>
+                                <span class="text-xs text-gray-400">السعر: 100 جـ.م</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-gray-50 hover:bg-purple-50 rounded-xl cursor-pointer transition">
+                            <input type="checkbox" value="100" class="w-5 h-5 accent-purple-700 service-item">
+                            <div>
+                                <span class="font-semibold text-gray-800 text-sm block">علاج جلد الوزة بالجسم والتقشير الفعال</span>
+                                <span class="text-xs text-gray-400">السعر: 100 جـ.م</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Calculator summary and dynamic visual -->
+                <div class="bg-purple-50 p-6 rounded-2xl flex flex-col justify-between border border-purple-100">
+                    <div>
+                        <h4 class="font-bold text-purple-950 mb-3 text-lg">ملخص حجزك:</h4>
+                        <div class="space-y-3 text-sm text-gray-600">
+                            <div class="flex justify-between">
+                                <span>عدد الجلسات المختارة:</span>
+                                <span id="sessions-count" class="font-bold text-purple-900">0 جلسات</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>متوسط مدة الجلسة الإجمالية:</span>
+                                <span id="total-time" class="font-bold text-purple-900">0 دقيقة</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>كفاءة النتائج المتوقعة:</span>
+                                <span id="results-strength" class="font-bold text-gray-500 transition-all duration-300">ابدئي الحجز!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-purple-200 text-center">
+                        <span class="text-xs text-gray-400 block uppercase font-bold tracking-wider mb-1">المبلغ الإجمالي</span>
+                        <div class="text-4xl font-black text-purple-950 mb-4" id="total-cost">0 <span class="text-lg font-bold">جـ.م</span></div>
+                        <a href="https://chat.whatsapp.com/FYqktzUdwQwIzrBX5e6puz" target="_blank" class="block w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-center py-3.5 px-6 rounded-xl transition duration-200 shadow-md transform hover:-translate-y-1 pulse-btn">
+                            <i class="fa-brands fa-whatsapp text-xl ml-2"></i> تأكيد الحجز الفوري عبر واتساب
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center bg-gradient-to-br from-purple-900 to-purple-950 text-white rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center opacity-5" style="background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80');"></div>
+            <div class="relative z-10 max-w-3xl mx-auto">
+                <h3 class="text-3xl md:text-4xl font-extrabold mb-4">احجزي مكانكِ الآن في القناطر الخيرية!</h3>
+                <p class="text-purple-200 text-base md:text-lg mb-8 max-w-xl mx-auto">
+                    الأماكن محدودة جداً للاستفادة من عرض الـ 100 جنيه الموحد. بادري بالحجز والتواصل معنا فوراً واحصلي على رونق الجمال الذي تستحقينه!
+                </p>
+
+                <!-- Phone Numbers Grid -->
+                <div class="mb-10">
+                    <h4 class="text-sm font-semibold text-purple-300 uppercase tracking-widest mb-4">تواصلوا معنا عبر الأرقام الموضحة:</h4>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+                        <a href="tel:01146660765" class="bg-white/10 hover:bg-white/20 border border-white/15 py-3.5 px-3 rounded-xl transition text-center text-sm md:text-base font-bold flex flex-col justify-center items-center gap-1">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <span>01146660765</span>
+                        </a>
+                        <a href="tel:01147666036" class="bg-white/10 hover:bg-white/20 border border-white/15 py-3.5 px-3 rounded-xl transition text-center text-sm md:text-base font-bold flex flex-col justify-center items-center gap-1">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <span>01147666036</span>
+                        </a>
+                        <a href="tel:01026269991" class="bg-white/10 hover:bg-white/20 border border-white/15 py-3.5 px-3 rounded-xl transition text-center text-sm md:text-base font-bold flex flex-col justify-center items-center gap-1">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <span>01026269991</span>
+                        </a>
+                        <a href="tel:01147666026" class="bg-white/10 hover:bg-white/20 border border-white/15 py-3.5 px-3 rounded-xl transition text-center text-sm md:text-base font-bold flex flex-col justify-center items-center gap-1">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <span>01147666026</span>
+                        </a>
+                        <a href="tel:01101021313" class="bg-white/10 hover:bg-white/20 border border-white/15 py-3.5 px-3 rounded-xl transition text-center text-sm md:text-base font-bold flex flex-col justify-center items-center gap-1">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <span>01101021313</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Digital Links Buttons -->
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="https://chat.whatsapp.com/FYqktzUdwQwIzrBX5e6puz" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-4 px-8 rounded-2xl flex items-center justify-center gap-2 transition duration-200 transform hover:scale-105 shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        انضمي لمجموعتنا على واتساب للحجز والاستفسار
+                    </a>
+                    <a href="https://www.facebook.com/share/195H1L8YT8/" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-extrabold py-4 px-8 rounded-2xl flex items-center justify-center gap-2 transition duration-200 transform hover:scale-105 shadow-lg">
+                        <i class="fa-brands fa-facebook text-2xl"></i>
+                        تابعي صفحتنا الرسمية على فيسبوك
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-to-br from-slate-950 via-neutral-900 to-red-950 text-white rounded-3xl p-8 md:p-12 mb-16 border border-red-900/30 shadow-2xl relative overflow-hidden">
+            <!-- Hexagonal Tech Grid Overlay -->
+            <div class="absolute inset-0 bg-[linear-gradient(to_right,#ef444405_1px,transparent_1px),linear-gradient(to_bottom,#ef444405_1px,transparent_1px)] bg-[size:20px_20px]"></div>
+            <div class="absolute -top-24 -left-24 w-96 h-96 bg-red-950/20 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-red-900/10 rounded-full blur-3xl"></div>
+
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Right Grid: Digital Forces Logo & Brand Badge -->
+                <div class="lg:col-span-4 flex flex-col items-center text-center border-b lg:border-b-0 lg:border-l border-red-900/20 pb-6 lg:pb-0 lg:pl-8">
+                    <img src="Logo.PNG" alt="Digital Forces Logo" class="w-36 h-36 md:w-44 md:h-44 object-contain drop-shadow-[0_0_15px_rgba(239,68,68,0.25)] hover:scale-105 transition-all duration-300 mb-4" onerror="this.src='https://placehold.co/160x160/120202/ffffff?text=Digital+Forces'">
+                    <span class="bg-red-900/40 text-red-400 border border-red-500/30 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase mb-2">
+                        🛡️ القوات الرقمية • Digital Forces 🛡️
+                    </span>
+                    <h4 class="text-base font-black text-white">تم تطوير وإدارة العمل الرقمي بالكامل</h4>
+                    <p class="text-[11px] text-neutral-400 mt-1 max-w-xs">نعمل على صياغة الحلول الرقمية، الأنظمة الفائقة، وتصميم وإدارة البوسترات التفاعلية.</p>
+                </div>
+
+                <!-- Left Grid: Commander & Structured Polygonal Contacts -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="border-b border-red-900/20 pb-4">
+                        <span class="text-amber-400 font-bold text-xs uppercase tracking-wider block mb-1">القيادة العليا للعمليات والتحول التقني</span>
+                        <h3 class="text-lg md:text-2xl font-black text-white flex flex-wrap items-center gap-2">
+                            <i class="fa-solid fa-medal text-amber-400 text-lg"></i>
+                            تحت إشراف القائد الأعلى:
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-amber-300 to-red-400 font-extrabold font-mono tracking-tight">Eng. Dr. Omar Makram Elbry</span>
+                        </h3>
+                    </div>
+
+                    <!-- Direct Fast Links -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <!-- Direct Call & WA -->
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3 flex items-center gap-3">
+                            <div class="polygon-icon w-10 h-10 bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-white text-sm"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[9px] text-neutral-400 block font-bold">Phone & WhatsApp</span>
+                                <a href="tel:+201147666026" class="text-xs font-bold text-white hover:text-red-400 transition block truncate">+20 114 766 6026</a>
+                            </div>
+                        </div>
+
+                        <!-- Personal Email -->
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3 flex items-center gap-3">
+                            <div class="polygon-icon w-10 h-10 bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-white text-sm"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[9px] text-neutral-400 block font-bold">Personal Email</span>
+                                <a href="mailto:cdr.omar_elbry@icloud.com" class="text-xs font-bold text-white hover:text-red-400 transition block truncate" title="cdr.omar_elbry@icloud.com">cdr.omar_elbry@icloud.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Official Business Email -->
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3 flex items-center gap-3">
+                            <div class="polygon-icon w-10 h-10 bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-building-shield text-white text-sm"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[9px] text-neutral-400 block font-bold">Official Email</span>
+                                <a href="mailto:digital_forces@outlook.com" class="text-xs font-bold text-white hover:text-red-400 transition block truncate" title="digital_forces@outlook.com">digital_forces@outlook.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Faceted Social Links Section -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                        <!-- Official Forces Grid -->
+                        <div>
+                            <h5 class="text-xs font-bold text-neutral-300 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-red-600 inline-block"></span> الحسابات الرسمية للقوات الرقمية:
+                            </h5>
+                            <div class="flex flex-wrap gap-2.5">
+                                <!-- WhatsApp Message -->
+                                <a href="https://wa.me/message/VFC4BZPYLFQFM1" target="_blank" title="Digital Forces WhatsApp" class="polygon-icon w-10 h-10 bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                </a>
+                                <!-- Official Instagram -->
+                                <a href="https://www.instagram.com/cdr.digital.forces" target="_blank" title="Digital Forces Instagram" class="polygon-icon w-10 h-10 bg-gradient-to-tr from-pink-500 to-purple-600 hover:opacity-90 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-instagram text-lg"></i>
+                                </a>
+                                <!-- Official Facebook -->
+                                <a href="https://www.facebook.com/share/191kxLPE2X" target="_blank" title="Digital Forces Facebook" class="polygon-icon w-10 h-10 bg-blue-600 hover:bg-blue-500 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-facebook-f text-lg"></i>
+                                </a>
+                                <!-- Official TikTok -->
+                                <a href="https://www.tiktok.com/@cdr.digital.forces" target="_blank" title="Digital Forces TikTok" class="polygon-icon w-10 h-10 bg-black border border-neutral-800 hover:border-red-600 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-tiktok text-lg"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Commander Personal Grid -->
+                        <div>
+                            <h5 class="text-xs font-bold text-neutral-300 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-amber-400 inline-block"></span> حسابات القائد الأعلى الشخصية:
+                            </h5>
+                            <div class="flex flex-wrap gap-2.5">
+                                <!-- Linktree -->
+                                <a href="https://linktr.ee/cdr.omar_elbry" target="_blank" title="Personal Linktree" class="polygon-icon w-10 h-10 bg-green-600 hover:bg-green-500 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-tree text-lg"></i>
+                                </a>
+                                <!-- Personal Instagram -->
+                                <a href="https://www.instagram.com/cdr.omar_elbry" target="_blank" title="Personal Instagram" class="polygon-icon w-10 h-10 bg-gradient-to-tr from-yellow-500 via-red-500 to-purple-600 hover:opacity-90 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-instagram text-lg"></i>
+                                </a>
+                                <!-- Personal Facebook -->
+                                <a href="https://www.facebook.com/share/17yjaFFK5h" target="_blank" title="Personal Facebook" class="polygon-icon w-10 h-10 bg-blue-800 hover:bg-blue-700 text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-facebook-f text-lg"></i>
+                                </a>
+                                <!-- Personal TikTok -->
+                                <a href="https://www.tiktok.com/@cdr.omarelbry" target="_blank" title="Personal TikTok" class="polygon-icon w-10 h-10 bg-neutral-900 border border-red-500/20 hover:bg-black text-white flex items-center justify-center shadow-md">
+                                    <i class="fa-brands fa-tiktok text-lg"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-500 py-8 px-4 text-center text-sm border-t border-gray-800">
+        <p class="mb-2">جميع الحقوق محفوظة لـ عيادة ومركز وقاية بالقناطر الخيرية © 2026</p>
+        <p class="text-xs text-gray-600">برمجة وتصميم وتأمين فني كامل بواسطة القوات الرقمية تحت إشراف Eng. Dr. Omar Makram Elbry.</p>
+    </footer>
+
+    <script>
+        /**
+         * ==========================================================================
+         * WEQAYA CLINIC & CENTER - INTERACTIVE CALCULATOR ENGINE
+         * Developed by: Digital Forces (القوات الرقمية)
+         * Under Supervision of: Eng. Dr. Omar Makram Elbry
+         * ==========================================================================
+         */
+
+        // الانتظار حتى تحميل مستند الصفحة بالكامل (DOM) لضمان بيئة عمل آمنة ومستقرة
+        document.addEventListener('DOMContentLoaded', () => {
+            // تشغيل الحسبة الأولية عند التحميل للتأكد من تصفير القيم
+            calculateTotal();
+
+            // إضافة مستمعات الأحداث لجميع عناصر الحجز تفادياً لوضع الدوال مباشرة في الـ HTML
+            const serviceCheckboxes = document.querySelectorAll('.service-item');
+            serviceCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', calculateTotal);
+            });
+
+            // ميزة إضافية: تمرير سلس (Smooth Scroll) عند الضغط على أزرار الاتصال والحجز
+            setupSmoothScrolling();
+        });
+
+        /**
+         * دالة حساب التكلفة الإجمالية وتحديث واجهة المستخدم ديناميكياً
+         */
+        function calculateTotal() {
+            const checkboxes = document.querySelectorAll('.service-item');
+            let total = 0;
+            let count = 0;
+
+            // المرور على كافة الخيارات المحددة وجمع قيمها
+            checkboxes.forEach(box => {
+                if (box.checked) {
+                    total += parseInt(box.value) || 0;
+                    count++;
+                }
+            });
+
+            // تحديث السعر الإجمالي داخل واجهة المستخدم
+            const totalCostEl = document.getElementById('total-cost');
+            if (totalCostEl) {
+                totalCostEl.innerHTML = `${total} <span class="text-lg font-bold">جـ.م</span>`;
+            }
+
+            // تحديث عدد الجلسات المختارة
+            const sessionsCountEl = document.getElementById('sessions-count');
+            if (sessionsCountEl) {
+                sessionsCountEl.innerText = `${count} جلسات`;
+            }
+
+            // حساب الوقت التقريبي للجلسات (افتراضياً 30 دقيقة لكل جلسة) وتحديثه
+            const totalTimeEl = document.getElementById('total-time');
+            if (totalTimeEl) {
+                totalTimeEl.innerText = `${count * 30} دقيقة تقريباً`;
+            }
+
+            // تحديث رسالة كفاءة النتائج بناءً على عدد الجلسات المختارة بأسلوب تفاعلي جذاب
+            updateResultsStrengthMessage(count);
+        }
+
+        /**
+         * دالة لتعديل رسالة تقييم كفاءة باقة العناية المحددة لتشجيع العميل
+         * @param {number} count - عدد الجلسات المختارة
+         */
+        function updateResultsStrengthMessage(count) {
+            const strengthEl = document.getElementById('results-strength');
+            if (!strengthEl) return;
+
+            if (count === 0) {
+                strengthEl.innerText = "ابدئي الحجز!";
+                strengthEl.className = "font-bold text-gray-500 transition-all duration-300";
+            } else if (count === 1) {
+                strengthEl.innerText = "نضارة أولية لطيفة 🌟";
+                strengthEl.className = "font-bold text-teal-600 transition-all duration-300";
+            } else if (count >= 2 && count <= 3) {
+                strengthEl.innerText = "برنامج عناية متكامل وممتاز! ✨";
+                strengthEl.className = "font-bold text-indigo-600 transition-all duration-300";
+            } else {
+                strengthEl.innerText = "تغيير جذري ونضارة ملكية فائقة! 🔥👸";
+                strengthEl.className = "font-bold text-rose-600 animate-pulse transition-all duration-300";
+            }
+        }
+
+        /**
+         * دالة إضافية لإعداد التنقل السلس عبر الأزرار الداخلية
+         */
+        function setupSmoothScrolling() {
+            const scrollButtons = document.querySelectorAll('a[href^="#"]');
+            scrollButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>
